@@ -1,5 +1,20 @@
 # Анализ данных на python
 
+## Отчёты по лабораторным работам
+
+| № | Работа | GitHub | Google Colab |
+| --- | --- | --- | --- |
+| 1 | Подготовка среды для анализа данных | [Отчёт](./les01/rep.ipynb) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Vlad-Pisarevskiy/dap-2024/blob/lab-reports/les01/rep.ipynb) |
+| 2 | Основы Python | [Отчёт](./les02/rep.ipynb) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Vlad-Pisarevskiy/dap-2024/blob/lab-reports/les02/rep.ipynb) |
+| 3 | NumPy | [Отчёт](./les03/rep.ipynb) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Vlad-Pisarevskiy/dap-2024/blob/lab-reports/les03/rep.ipynb) |
+| 4 | Анализ данных пассажиров «Титаника» | [Отчёт](./les04/rep.ipynb) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Vlad-Pisarevskiy/dap-2024/blob/lab-reports/les04/rep.ipynb) |
+| 5 | Визуализация данных | [Отчёт](./les05/rep.ipynb) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Vlad-Pisarevskiy/dap-2024/blob/lab-reports/les05/rep.ipynb) |
+| 6 | Линейная регрессия | [Отчёт](./les06/rep.ipynb) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Vlad-Pisarevskiy/dap-2024/blob/lab-reports/les06/rep.ipynb) |
+| 7 | Классификация | [Отчёт](./les07/rep.ipynb) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Vlad-Pisarevskiy/dap-2024/blob/lab-reports/les07/rep.ipynb) |
+| 8 | Кластеризация | [Отчёт](./les08/rep.ipynb) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Vlad-Pisarevskiy/dap-2024/blob/lab-reports/les08/rep.ipynb) |
+
+Чтобы сохранить изменения из Colab обратно, выбери **Файл → Сохранить копию на GitHub**. При первом сохранении разреши Colab доступ к GitHub. В окне сохранения укажи репозиторий `Vlad-Pisarevskiy/dap-2024`, ветку `lab-reports` и путь к отчёту, например `les01/rep.ipynb`.
+
 ## Занятия
 
 1. [Введение в анализ данных. Jupyter Notebook](./les01/)
